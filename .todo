@@ -1,0 +1,32 @@
+
+1) POST /api/v1/auth/signup  
+2) POST /api/v1/auth/login
+3) POST /api/v1/auth/logout  (auth middleWares)
+4) GET /api/v1/users/profile  (auth middleWares)
+5) PUT /api/v1/users/profile  (auth middleWares)
+6) GET /api/v1/users/:id      (auth,id,role(admin,manager) middleWares)
+7) PUT /api/v1/users/:id/role (auth,id,role(admin) middleWares)
+8) DELETE /api/v1/users/:id   (auth,id,role(admin),id middleWares)
+9) POST /api/v1/rooms         (auth,role(admin,manager) middleWares)
+10) PUT /api/v1/rooms/:id      (auth,role(admin,manager),id middelWares)
+11) DELETE /api/v1/rooms/:id  (auth,role(admin),id middelWares)
+12) GET /api/v1/rooms
+13) GET /api/v1/rooms/:id
+14) PATCH /api/v1/rooms/:id/status  (auth,role(admin,manger,receptionist),id middleWares) 
+15) POST /api/v1/rooms/:roomId/seasonal-price  (auth,role(admin,manager),id middleWares)
+16) PUT /api/v1/discounts/:discountId  (auth,role(admin),id middleWares)
+17) DELETE /api/v1/discounts/:discountId  (auth,role(admin),id middelWares)
+18) GET /api/v1/rooms/:roomId/calculate-price 
+19) POST /api/v1/bookings  (auth middelWares)
+20) GET /api/v1/bookings/my  (auth middleWares)
+21) GET /api/v1/bookings/:id  (auth,id middleWares)
+22) PUT /api/v1/bookings/:id  (auth,id middleWares)
+23) DELETE /api/v1/bookings/:id  (auth,id middleWares)
+24) PUT /api/v1/bookings/:id/status  (auth,role(admin,manager,receptionist),id middleWares)
+25) POST /api/v1/bookings/:id/checkin  (auth,role(receptionist,manager,admin),id middleWares)
+26) POST /api/v1/bookings/:id/checkout  (auth,role(receptionist,manager,admin),id middleWares)
+27) POST /api/v1/bookings/:id/review  (auth,role(guest),id middleWares)
+28) GET /api/v1/hotel/reviews 
+29) DELETE /api/v1/reviews/:reviewId  (auth,role(admin,guest),id) 
+
+
